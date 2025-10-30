@@ -10,8 +10,8 @@ function CategoryBlog() {
         <div className='space-y-6'>
             {filter_blog.map(item => (
                 <div key={item.id} className='flex justify-between gap-4'>
-                    <img className='w-[30%] rounded-md' src={item.image} alt="" />
-                    <div className='space-y-2'>
+                    <img className='w-[30%] h-40 object-cover  rounded-md' src={item.image} alt="" />
+                    <div className='space-y-2 w-[70%]'>
                         <h1>{item.title}</h1>
                         <button className='px-2 bg-[#FB5875] text-white rounded-md'>Read Blog</button>
                     </div>
