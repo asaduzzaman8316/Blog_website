@@ -4,7 +4,7 @@ import { PiTelegramLogoLight } from 'react-icons/pi'
 function Navbar() {
     const menu = ["Home", "Success Story", "About", "Blog", 'Contact']
     return (
-        <div className='flex justify-between items-center  container mx-auto px-12 py-5 border border-gray-300 shadow-lg'>
+        <div className='flex justify-between items-center mx-auto px-12 py-5 border border-gray-300 shadow-lg'>
             <h1 className='text-2xl font-semibold'>Blogger</h1>
             <div className='flex gap-5'>
                 {menu.map((item, idx) => (
